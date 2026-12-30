@@ -1,6 +1,6 @@
 // MODEL (frontend): backend-এর সাথে কথা বলে (fetch API)। এখানে HTML-এর কোনো কাজ নেই।
 const StudentModel = {
-  API_URL: "http://127.0.0.1:8000/student",
+  API_URL: "https://mvc-project-3-hyoj.onrender.com/student",
 
   async request(path, method = "GET", body = null) {
     let res;
